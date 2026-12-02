@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="上海交通大学体育系硕士研究生个人主页，关注运动情境中的人因工程、人机交互与智能运动健康系统。">
+<title>About</title>
+<style>
+:root{
+  --accent:#B65E3B;
+  --accent-hover:#93452D;
+  --accent-soft:rgba(182,94,59,.10);
+  --text:#302B27;
+  --muted:#80766E;
+  --soft:#F5F1EA;
+  --line:#E9E1D7;
+  --page:#FFFEFC;
+  --tag:#F1EAE0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;background:var(--page);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK SC",
+  "Microsoft YaHei","PingFang SC",Arial,sans-serif;
+  font-size:15px;line-height:1.78;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-hover);text-decoration:underline}
+button,input{font:inherit}
+.site-header{height:58px;background:var(--soft);width:100%}
+.header-inner{
+  max-width:1040px;height:58px;margin:auto;padding:0 26px;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+}
+.brand{font-weight:650;font-size:16px;color:#333;text-decoration:none;white-space:nowrap}
+.brand:hover{text-decoration:none;color:var(--accent)}
+.nav{display:flex;align-items:center;gap:22px}
+.nav a{font-size:13px;color:#4c4d51}
+.nav a:hover,.nav a.active{color:var(--accent);text-decoration:none}
+.nav .round-link{
+  border:1px solid #DED4C8;border-radius:999px;padding:5px 13px;
+  background:#fff;color:#444;font-size:12px;
+}
+.nav .round-link:hover{border-color:var(--accent);color:var(--accent)}
+.mobile-menu{display:none;border:0;background:transparent;color:#444;font-size:21px}
+main{max-width:1040px;margin:0 auto;padding:44px 26px 58px}
+.article{max-width:790px;margin:0 auto}
+.page-title{font-size:38px;line-height:1.25;letter-spacing:-.8px;margin:0 0 22px;font-weight:750;color:#202124}
+.intro{font-size:16px;line-height:1.9;margin:0 0 24px;color:#44484e}
+.intro strong{color:#25262a}
+/* 头像 */
+.avatar-wrap{float:left;margin:6px 26px 10px 0}
+.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;
+  border:3px solid #fff;box-shadow:0 4px 18px rgba(0,0,0,.14)}
+.caption{display:block;text-align:center;font-size:12px;color:var(--muted);margin-top:8px}
+@media(max-width:560px){
+  .avatar{width:110px;height:110px}
+  .avatar-wrap{float:none;text-align:center;margin:6px 0 16px}
+}
+.meta-line{font-size:13px;color:var(--muted);margin-top:-12px;margin-bottom:24px}
+.pills{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 28px}
+.pill{
+  display:inline-block;background:var(--tag);color:#55565b;
+  padding:2px 10px;border-radius:999px;font-size:12px;line-height:1.8;
+}
+.pill.accent{background:var(--accent-soft);color:var(--accent)}
+.section{margin:34px 0 0}
+h2{
+  font-size:24px;line-height:1.35;margin:0 0 17px;
+  font-weight:720;color:#242529;letter-spacing:-.25px;
+}
+h3{font-size:17px;line-height:1.55;margin:0 0 4px;font-weight:700;color:#2d2e32}
+p{margin:7px 0 10px}
+ul{margin:7px 0 13px;padding-left:22px}
+li{padding-left:2px;margin:4px 0}
+.entry{margin:0 0 22px}
+.entry:last-child{margin-bottom:0}
+.entry-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.date{font-size:12px;color:#888b91;white-space:nowrap}
+.subline{font-size:13px;color:var(--muted);margin:2px 0 6px}
+.entry p,.entry li{font-size:14px}
+.pub-list{list-style:none;padding:0;margin:0}
+.pub-list li{padding:0 0 16px;margin:0 0 16px;border-bottom:1px solid var(--line)}
+.pub-list li:last-child{border:0;margin-bottom:0;padding-bottom:0}
+.pub-year{font-size:12px;color:#85888e;margin-bottom:3px}
+.pub-title{font-weight:650;color:#292a2d}
+.pub-meta{font-size:13px;color:var(--muted);margin-top:3px}
+.skill-list{margin:0;padding:0;list-style:none}
+.skill-list li{margin:8px 0;font-size:14px}
+.skill-list strong{font-weight:700;color:#34353a}
+.contact-box{
+  margin-top:38px;padding:20px 22px;background:#F7F2EB;border-radius:12px;
+}
+.contact-box h2{font-size:20px;margin-bottom:8px}
+.contact-line{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#666}
+.contact-line a{font-weight:600}
+.site-footer{background:var(--soft);padding:22px 20px;text-align:center;color:#777;font-size:12px}
+.footer-mark{font-size:18px;color:#38393d;margin-bottom:4px}
+.lang-toggle{
+  border:1px solid var(--line);background:#fff;color:#4c4d51;
+  border-radius:999px;padding:4px 12px;font-size:12px;cursor:pointer;
+  white-space:nowrap;
+}
+.lang-toggle:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:720px){
+  .header-inner{padding:0 17px}
+  .nav{gap:12px}
+  .nav a{font-size:12px}
+  main{padding:32px 18px 44px}
+  .page-title{font-size:32px}
+  h2{font-size:22px}
+}
+@media(max-width:560px){
+  .site-header,.header-inner{height:auto;min-height:54px}
+  .header-inner{align-items:flex-start;padding:14px 17px;flex-wrap:wrap}
+  .mobile-menu{display:block;margin-left:auto}
+  .nav{display:none;width:100%;flex-wrap:wrap;gap:10px 18px;padding:6px 0 2px}
+  .nav.open{display:flex}
+  .entry-head{display:block}
+  .date{display:block;margin-top:2px}
+  .page-title{font-size:30px}
+}
+@page{size:A4;margin:16mm 17mm}
+@media print{
+  body{font-size:10pt;line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .site-header,.site-footer{display:none!important}
+  main{max-width:none;padding:0}
+  .article{max-width:none}
+  .page-title{font-size:25pt;margin-bottom:12pt}
+  h2{font-size:15pt;margin-bottom:8pt}
+  h3{font-size:11pt}
+  .section{margin-top:18pt}
+  .entry,.pub-list li{break-inside:avoid}
+  .contact-box{background:#fff;padding:0;border-radius:0}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top">🍁</a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="打开导航">☰</button>
+    <nav class="nav" id="nav">
+      <a class="active" href="#about">About</a>
+      <a href="#perspective">Perspective</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<article class="article">
+  <section id="about">
+    <h1 class="page-title">About</h1>
+    <div class="avatar-wrap">
+      <img class="avatar" src="avatar.jpg" alt="个人头像">
+      <span class="caption">Daniel Ding</span>
+    </div>
+    <p class="intro">
+      目前就读于上海交通大学体育系，专业背景为运动科学。
+    </p>
+    <p class="intro">
+      这学期开始更多地关注人因工程与人机交互，尤其是人与智能设备之间的关系。相比单纯研究运动表现和训练效果，我也想了解人在使用设备的过程中，如何获取和理解信息，以及不同的交互方式会怎样影响人的行为和体验。
+    </p>
+    <p class="intro">
+      目前正在开展运动中可穿戴设备实时反馈相关的综述研究，也在学习人机交互的研究方法和一些基础技术。希望接下来有机会参与相关项目，进一步了解这个领域。
+    </p>
+    <div class="pills">
+      <span class="pill accent">Human-Computer Interaction</span>
+      <span class="pill">Human Factors</span>
+      <span class="pill">Multimodal Interaction</span>
+      <span class="pill">Human-AI Interaction</span>
+      <span class="pill">Sports & Health Technology</span>
+    </div>
+
+    <div class="section" id="perspective">
+      <h2>Research Perspective</h2>
+     
+      <p>目前比较感兴趣的一些问题：</p>
+      <ul>
+        <li>人在运动过程中如何获取和使用智能设备提供的信息？</li>
+        <li>不同反馈形式和交互时机会对人的感知、注意力及运动行为产生怎样的影响？</li>
+        <li>智能设备进入实际使用场景后，人们是如何使用和适应这些技术的？</li>
+      </ul>
+      <p>
+        除了运动场景，我也对其他情境下的人机交互研究感兴趣，尤其是用户研究、行为实验和多模态交互。目前仍在探索具体方向，希望通过阅读和科研实践加深对这一领域的认识。
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>上海交通大学 · 体育系</h3>
+          <span class="date">2025.09 — 2028.03 (Expected)</span>
+        </div>
+        <p class="subline">硕士研究生</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>郑州大学 · 运动与体育学院</h3>
+          <span class="date">2020.09 — 2024.06</span>
+        </div>
+        <p class="subline">本科</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="research">
+    <h2>Research Experience</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>运动中可穿戴实时反馈的反馈模态、运动任务与人体结局：结构化证据图谱</h3>
+        <span class="date">2026.10 — Present</span>
+      </div>
+      <p class="subline">范围综述（Scoping Review）</p>
+      <ul>
+        <li>梳理运动过程中可穿戴设备实时反馈的形式、应用场景及其对人的影响。</li>
+        <li>开展研究方案设计、文献检索、筛选及全文数据提取。</li>
+        <li>截至2026年11月，纳入73篇全文文献，全文数据提取即将完成。</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>实施科学视域下中小学学校体育政策研究</h3>
+        <span class="date">2026.05 — 2026.07</span>
+      </div>
+      <p class="subline">主要研究者（导师指导） · 文献综述、比较研究</p>
+      <ul>
+        <li>尝试将实施科学引入学校体育政策研究，分析政策实施过程中的影响因素、实施策略及结果。</li>
+        <li>梳理国内外相关研究，构建学校体育政策实施分析框架（CSPIF）。</li>
+        <li>参与研究设计、文献筛选、数据编码、分析及论文撰写。</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <h3>国社科项目《青少年健康管理的社会支持体系研究》</h3>
+      <p class="subline">子课题参与者</p>
+      <ul>
+        <li>参与子课题：青少年健康管理社会支持体系的政策优化与实践示范；拟结合该子课题开展硕士学位论文研究</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="publications">
+    <h2>Academic Outputs</h2>
+    <ul class="pub-list">
+      <li>
+        <div class="pub-year">2026 · November 14</div>
+        <div class="pub-title">Wearable Real-Time Feedback During Exercise: An evidence map of information design and human factors</div>
+        <div class="pub-meta">Oral Presentation · 2026 International Conference on Sport Sciences (ICSS) · Shanghai</div>
+      </li>
+      <li>
+        <div class="pub-year">2026 · October 17–18</div>
+        <div class="pub-title">实施科学视域下中小学学校体育政策研究</div>
+        <div class="pub-meta">墙报交流 · 第六届全民健身科学大会 · 北京</div>
+      </li>
+      <li>
+        <div class="pub-year">2026 · March</div>
+        <div class="pub-title">AI赋能高校体育教育的热点、挑战与展望——基于CiteSpace文献计量可视化分析</div>
+        <div class="pub-meta">墙报展示 · 中国高校第八届教学学术年会 · 上海</div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" id="projects">
+    <h2>Personal Projects</h2>
+    <div class="entry">
+      <h3>KcalMate · AI热量管理智能体</h3>
+      <p class="subline">Coze, LLM, Workflow</p>
+      <ul>
+        <li>尝试将运动营养和能量平衡知识应用于AI热量管理工具，使用Coze搭建智能体原型，实现饮食与运动记录、热量目标计算及反馈等功能。</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <h3>ScholarFlow · AI辅助学术汇报编辑器</h3>
+      <p class="subline">
+        HTML / AI-assisted Coding
+      </p>
+      <ul>
+        <li>针对AI生成学术汇报时内容结构难以控制、局部修改不便的问题，尝试设计了一套分章节编辑的交互流程，并借助AI完成前端Demo。目前仅为交互原型，尚未接入模型生成服务。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <h2>Professional Experience</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>乔山健康 · Welltivity业务线</h3>
+        <span class="date">2026.09 — 2026.11</span>
+      </div>
+      <p class="subline">实习生</p>
+      <ul>
+        <li>参与面向企业的数字化运动健康服务相关行业及竞品调研、运动健康App产品体验与分析、运动课程内容分析。</li>
+        <li>开展运动健康App体验分析、运动课程及智能健身器械的使用场景分析。</li>
+        <li>完成产品体验报告与功能分析报告，参与产品功能的改进。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <h2>Skills</h2>
+    <ul class="skill-list">
+      <li><strong>运动科学基础：</strong>
+        运动生理学、运动解剖学、运动心理学、运动训练学等。</li>
+      <li><strong>科研方法：</strong>
+        文献检索、筛选与数据提取、系统综述与范围综述、文献计量分析、实验设计与统计分析基础</li>
+      <li><strong>科研工具：</strong>
+        Excel、SPSS、EndNote、CiteSpace、Python、Figma（基础）</li>
+      <li><strong>Currently Learning</strong>
+       人因工程与人机交互研究方法、用户研究与交互评价、智能体与交互原型开发</li>
+    </ul>
+  </section>
+  <section class="contact-box" id="contact">
+    <h2>Contact</h2>
+    <div class="contact-line">
+      <span>Shanghai Jiao Tong University</span>
+    </div>
+  </section>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-mark">🍁</div>
+  <div>© 2026 · DANIEL Website</div>
+</footer>
+
+
+</body>
+</html>
